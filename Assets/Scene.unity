@@ -222,6 +222,7 @@ GameObject:
   - component: {fileID: 337492383}
   - component: {fileID: 337492384}
   - component: {fileID: 337492385}
+  - component: {fileID: 337492386}
   m_Layer: 0
   m_Name: mouth
   m_TagString: Untagged
@@ -238,7 +239,7 @@ Transform:
   m_GameObject: {fileID: 337492382}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.547, y: 1.732, z: 0}
+  m_LocalPosition: {x: -1.547, y: 1.642, z: 0}
   m_LocalScale: {x: 3.5, y: 3.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -318,6 +319,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Breathing
   amp: 0.08
   speed: 2
+--- !u!95 &337492386
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 337492382}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 0675a32509b86cf47b47f69781738fc7, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &887235267
 GameObject:
   m_ObjectHideFlags: 0
@@ -329,7 +352,7 @@ GameObject:
   - component: {fileID: 887235269}
   - component: {fileID: 887235268}
   m_Layer: 0
-  m_Name: Square (1)
+  m_Name: whiteboard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -404,8 +427,8 @@ Transform:
   m_GameObject: {fileID: 887235267}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.0323, y: 0.1648, z: 0}
-  m_LocalScale: {x: 11.312912, y: 9.569139, z: 1}
+  m_LocalPosition: {x: 0.0323, y: 1.0343, z: 0}
+  m_LocalScale: {x: 11.312912, y: 7.0303593, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -497,7 +520,7 @@ Transform:
   m_GameObject: {fileID: 1082370976}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.39, y: 0.09, z: 0}
+  m_LocalPosition: {x: -1.39, y: 0, z: 0}
   m_LocalScale: {x: 3.5, y: 3.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -544,7 +567,7 @@ Transform:
   m_GameObject: {fileID: 1285054890}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.51, y: 0.15, z: 0}
+  m_LocalPosition: {x: -1.51, y: 0.060000002, z: 0}
   m_LocalScale: {x: 3.5, y: 3.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -634,6 +657,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1383728693}
   - component: {fileID: 1383728694}
+  - component: {fileID: 1383728695}
   m_Layer: 0
   m_Name: dress
   m_TagString: Untagged
@@ -716,6 +740,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &1383728695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1383728692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ac1a326ba6275344906fa8b69e5cb77, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Breathing
+  amp: 0.03
+  speed: 2
 --- !u!1 &1384741656
 GameObject:
   m_ObjectHideFlags: 0
@@ -880,13 +918,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1440052355}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0.31400794, w: 0.94942033}
-  m_LocalPosition: {x: -0.62, y: -0.14, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0.19898756, w: 0.9800021}
+  m_LocalPosition: {x: -0.61, y: -0.34, z: 0}
   m_LocalScale: {x: 3.5, y: 3.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2139122449}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -36.602}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -22.956}
 --- !u!212 &1440052357
 SpriteRenderer:
   serializedVersion: 3
@@ -1063,7 +1101,7 @@ Transform:
   m_GameObject: {fileID: 1944772708}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.5512799, y: 2.31292, z: 0}
+  m_LocalPosition: {x: -1.5512799, y: 2.2229202, z: 0}
   m_LocalScale: {x: 3.5, y: 3.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1108,7 +1146,7 @@ Transform:
   m_GameObject: {fileID: 2139122448}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.29, y: 0.36, z: 0}
+  m_LocalPosition: {x: -4.15, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
