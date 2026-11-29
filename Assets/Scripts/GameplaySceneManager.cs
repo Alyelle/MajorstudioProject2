@@ -8,6 +8,8 @@ public class GameplaySceneManager : MonoBehaviour
     public ShakeManager shakeManager;
     public GameTimer gameTimer;
     public BlinkManager blinkManager;
+    public HomeManager homeManager;
+
     void Start()
     {
         if (shakeManager != null)
@@ -18,6 +20,7 @@ public class GameplaySceneManager : MonoBehaviour
         
         gameTimer.OnGameTimeout.AddListener(GameLost);
         blinkManager.OnEyesBurnt.AddListener(GameLost);
+        homeManager.onAllHomesMatching.AddListener(GameWon);
     }
 
     // Update is called once per frame
@@ -29,5 +32,10 @@ public class GameplaySceneManager : MonoBehaviour
     void GameLost()
     {
         print("you lose lol");
+    }
+
+    void GameWon()
+    {
+        print("you won lol");
     }
 }

@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 9049960492272720478}
   - component: {fileID: 3874142945681263647}
   - component: {fileID: -1491670138335629910}
+  - component: {fileID: 3213211425089356083}
   m_Layer: 5
   m_Name: Textbox
   m_TagString: Untagged
@@ -133,7 +134,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6915158715747620803}
-  m_BodyType: 0
+  m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -164,6 +165,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 037aaaa690867cd449e68c10b8873950, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  matchID: 0
+  moveBehaviour: {fileID: 3213211425089356083}
+--- !u!114 &3213211425089356083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6915158715747620803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a629aa8ba57a1546b19812c544fb1d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DVDBounce
+  minSpeed: 100
+  maxSpeed: 500
 --- !u!1 &7765851922483982957
 GameObject:
   m_ObjectHideFlags: 0

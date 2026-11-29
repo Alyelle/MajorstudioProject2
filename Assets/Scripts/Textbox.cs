@@ -5,6 +5,10 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class Textbox : MonoBehaviour
 {
+    #region Serialized
+    public int matchID;
+    public MonoBehaviour moveBehaviour; // handles DVD movement, or whatever movement we want
+    #endregion
 
     #region Variables
 
@@ -41,14 +45,16 @@ public class Textbox : MonoBehaviour
 
         // Canvas
         canvas = GetComponentInParent<Canvas>();
+
+        if (moveBehaviour != null) moveBehaviour.enabled = true;
     }
 
     void OnTriggerEnter2D(Collider2D collision) 
     {
-        if (collision.GetComponent<TextboxHome>() != null)
+        if (collision.TryGetComponent<TextboxHome>(out TextboxHome aux))
         {
             isOverlapping = true;
-            textboxHome = collision.GetComponent<TextboxHome>();
+            textboxHome = aux;
         }
     }
 
@@ -63,6 +69,7 @@ public class Textbox : MonoBehaviour
 
     public void OnMouseClick()
     {
+        if (moveBehaviour != null) moveBehaviour.enabled = false;
         isDragging = true;
         if (canvas != null)
         {
@@ -82,12 +89,20 @@ public class Textbox : MonoBehaviour
     public void OnMouseRelease()
     {
         // If it's overlapping over its home, then snap
+        bool willMoveFlag = true;
         if (isDragging && isOverlapping && textboxHome != null)
         {
             // transform.SetParent(textboxHome.transform, false); // false to snap
             // transform.localPosition = Vector3.zero;
-            transform.position = textboxHome.transform.position;
+            if (textboxHome.CheckMatch(matchID))
+            {
+                willMoveFlag = false;
+                transform.position = textboxHome.transform.position;
+            }
+            
         }
         isDragging = false;
+        if (moveBehaviour != null && willMoveFlag) moveBehaviour.enabled = true;
+        
     }
 }
