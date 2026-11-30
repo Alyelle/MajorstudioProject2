@@ -60,7 +60,7 @@ public class Textbox : MonoBehaviour
 
     void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.GetComponent<TextboxHome>() != null)
+        if (collision.GetComponent<TextboxHome>() == textboxHome)
         {
             isOverlapping = false;
             textboxHome = null;
