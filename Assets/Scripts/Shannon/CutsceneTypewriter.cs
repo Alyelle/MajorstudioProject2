@@ -5,10 +5,19 @@ using TMPro;
 using System.Collections;
 public class CutsceneTy : MonoBehaviour
 {
-    [SerializeField] public TMP_Text dialogueText;
+    [System.Serializable]
+    public struct Dialogue
+    {
+        [TextArea(3, 5)]
+        public string text;
+        public AudioClip voice;
+    }
 
-    [TextArea(3, 5)]
-    [SerializeField] public string[] dialogue;
+    [SerializeField] public TMP_Text dialogueText;
+    [SerializeField] public AudioSource audioSrc;
+
+    
+    [SerializeField] public Dialogue[] dial;
 
     [SerializeField] public float typingSpeed = 0.04f;
     [SerializeField] public string nextScene;
@@ -35,15 +44,20 @@ public class CutsceneTy : MonoBehaviour
     void ShowDialogue()
     {
         typingCoroutine = StartCoroutine(TypeDialogue());
+
+        audioSrc.Stop();
+        audioSrc.clip = dial[index].voice;
+
+        audioSrc.Play();
     }
 
     IEnumerator TypeDialogue()
     {
-        Debug.Log("TypeDialogue");
+        //Debug.Log("TypeDialogue");
         isTyping = true;
         dialogueText.text = "";
 
-        foreach (char letter in dialogue[index])
+        foreach (char letter in dial[index].text)
         {
             dialogueText.text += letter;
             yield return new WaitForSecondsRealtime(typingSpeed);
@@ -54,16 +68,18 @@ public class CutsceneTy : MonoBehaviour
 
     public void NextDialogue()
     {
+        audioSrc.Stop();
+
         if (isTyping)
         {
             StopCoroutine(typingCoroutine);
-            dialogueText.text = dialogue[index];
+            dialogueText.text = dial[index].text;
             isTyping = false;
             return;
         }
         index++;
 
-        if (index < dialogue.Length)
+        if (index < dial.Length)
         {
             ShowDialogue();
         }
