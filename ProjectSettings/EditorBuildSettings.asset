@@ -8,9 +8,6 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/ShannonTest.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 0
-    path: Assets/Scenes/LEVEL0.unity
-    guid: fac3613e21e38cd4c8b2b69f3708128f
   - enabled: 1
     path: Assets/Scenes/LEVEL1.unity
     guid: ea837e7e3d5a3a14cbde71865163b9bb
@@ -20,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/LEVEL3.unity
     guid: 4a34dcdd74d50234385be79332ea967d
+  - enabled: 1
+    path: Assets/Scenes/LEVEL_END.unity
+    guid: 2e69f9d7ad620d643ab4cee740f98ff6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
