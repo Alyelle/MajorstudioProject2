@@ -50,8 +50,8 @@ public class DVDBounce : MonoBehaviour
 
         Vector3 testVel = velocity * Time.fixedDeltaTime;
         Vector3 testNewPos = transform.position + testVel;
-        if ((testNewPos.y > top) || testNewPos.y < bottom) velocity *= new Vector2(0, -1);
-        if ((testNewPos.x < left) || testNewPos.x > right) velocity *= new Vector2(-1, 0);
+        if ((testNewPos.y > top) || testNewPos.y < bottom) velocity.y *= -1;
+        if ((testNewPos.x < left) || testNewPos.x > right) velocity.x *= -1;
         rb.MovePosition(transform.position + velocity * Time.fixedDeltaTime);
     }
 }

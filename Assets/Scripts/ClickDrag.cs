@@ -55,7 +55,7 @@ public class ClickDrag : MonoBehaviour
         // When the Mouse is Held Down, and There's a Textbox
         if (isMousePressed && textbox != null)
         {
-            textbox.OnMouseDown(transform.position);
+            textbox.FollowMouse(transform.position);
         }
         
         // Check if Mouse Clicks on this Object

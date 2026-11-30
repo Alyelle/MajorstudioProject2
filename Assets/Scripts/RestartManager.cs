@@ -19,7 +19,7 @@ public class RestartManager : MonoBehaviour
             // Restart to the First Scene
             if (restartToBeginning)
             {
-                SceneManager.LoadScene(0);
+                SceneManager.LoadScene(1);
             }
             // Restart the Current Scene
             else

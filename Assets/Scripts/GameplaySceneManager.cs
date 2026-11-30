@@ -22,7 +22,6 @@ public class GameplaySceneManager : MonoBehaviour
         gameTimer.OnGameTimeout.AddListener(GameLost);
         blinkManager.OnEyesBurnt.AddListener(GameLost);
         homeManager.onAllHomesMatching.AddListener(GameWon);
-        homeManager.onAllHomesMatching.AddListener(LoadNextScene);
     }
 
     // Update is called once per frame
@@ -33,22 +32,23 @@ public class GameplaySceneManager : MonoBehaviour
 
     void GameLost()
     {
-        print("you lose lol");
+        print("you lose lol, reset to the first level");
+        SceneManager.LoadScene(3); // Loads the first level
     }
 
     void GameWon()
     {
-        print("you won lol");
+        print("you won lol, this is the end");
+        LoadNextScene();
     }
 
     void LoadNextScene()
     {
+        // This function runs for everything except for the last scene (ie END_VICTORY) - 11/30
         int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
         if (nextSceneIndex < SceneManager.sceneCountInBuildSettings)
         {
             SceneManager.LoadScene(nextSceneIndex);
         }
-
-        // This function runs for everything except for the last scene.
     }
 }

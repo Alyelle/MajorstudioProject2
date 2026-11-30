@@ -78,7 +78,7 @@ public class Textbox : MonoBehaviour
         }
     }
 
-    public void OnMouseDown(Vector2 mousePos)
+    public void FollowMouse(Vector2 mousePos)
     {
         if (isDragging)
         {
