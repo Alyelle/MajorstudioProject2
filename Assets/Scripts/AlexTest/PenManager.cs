@@ -25,7 +25,8 @@ public class PenManager : MonoBehaviour
         if (timer >= spreadDelay)
         {
             timer = 0;
-            GameObject newSpread = GameObjectUtility.DuplicateGameObject(spread);
+            GameObject newSpread = Instantiate(spread, spread.transform.parent);
+            //GameObject newSpread = GameObjectUtility.DuplicateGameObject(spread);
             newSpread.transform.position = transform.position;
         }
         
