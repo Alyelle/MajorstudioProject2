@@ -14,11 +14,14 @@ public class ClickDrag : MonoBehaviour
     private BoxCollider2D collider;
     private Rigidbody2D rb;
 
-    // TextboxHome
+    // Textbox
     private Textbox textbox;
 
     // States
     private bool isMousePressed;
+
+    // Button (Alex)
+    private GameButton button;
 
     #endregion
 
@@ -40,7 +43,7 @@ public class ClickDrag : MonoBehaviour
     void Update()
     {
         // Get Mouse Position
-        Vector2 mousePos = Mouse.current.position.ReadValue();
+        // Vector2 mousePos = Mouse.current.position.ReadValue();
 
         // Click to Drag
         if (Mouse.current.leftButton.wasPressedThisFrame && !isMousePressed && textbox != null)
@@ -52,7 +55,7 @@ public class ClickDrag : MonoBehaviour
         // When the Mouse is Held Down, and There's a Textbox
         if (isMousePressed && textbox != null)
         {
-            textbox.OnMouseDown(mousePos);
+            textbox.OnMouseDown(transform.position);
         }
         
         // Check if Mouse Clicks on this Object
@@ -64,6 +67,32 @@ public class ClickDrag : MonoBehaviour
             }
             isMousePressed = false;
         }
+
+
+        // Copy_Paste code for the button. We really should find a way to reuse some code here:
+        {
+            if (Mouse.current.leftButton.wasPressedThisFrame && !isMousePressed && button != null)
+            {
+                isMousePressed = true;
+                button.Press();
+            }
+
+            // When the Mouse is Held Down, and There's a Textbox
+            if (isMousePressed && button != null)
+            {
+                button.Hold(transform.position);
+            }
+            
+            // Check if Mouse Clicks on this Object
+            if (Mouse.current.leftButton.wasReleasedThisFrame && isMousePressed)
+            {
+                if (button != null)
+                {
+                    button.Release();
+                }
+                isMousePressed = false;
+            }
+        }
     }
 
     void OnTriggerEnter2D(Collider2D collision)
@@ -72,6 +101,12 @@ public class ClickDrag : MonoBehaviour
         {
             textbox = collision.GetComponent<Textbox>();
         }
+
+        // Same for button. It might be interesting to see if we can reuse code in some way.
+        if (collision.TryGetComponent<GameButton>(out var aux)) // IntelliSense suggested me this formatting
+        {
+            button = aux;
+        }
     }
 
     void OnTriggerExit2D(Collider2D collision)
@@ -79,6 +114,12 @@ public class ClickDrag : MonoBehaviour
         if (!isMousePressed && collision.GetComponent<Textbox>() == textbox)
         {
             textbox = null;
+        }
+
+        // Same for button. It might be interesting to see if we can reuse code in some way.
+        if (collision.GetComponent<GameButton>() == button)
+        {
+            button = null;
         }
     }
 }
