@@ -179,8 +179,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a629aa8ba57a1546b19812c544fb1d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DVDBounce
-  minSpeed: 100
-  maxSpeed: 500
+  minSpeed: 300
+  maxSpeed: 1000
 --- !u!1 &7765851922483982957
 GameObject:
   m_ObjectHideFlags: 0
