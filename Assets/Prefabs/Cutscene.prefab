@@ -42,6 +42,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 8028859748517567562}
     m_Modifications:
     - target: {fileID: 2272440437056161856, guid: 994ad384b3635cb468130b40ac76ccc3, type: 3}
+      propertyPath: nextScene
+      value: LEVEL1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2272440437056161856, guid: 994ad384b3635cb468130b40ac76ccc3, type: 3}
       propertyPath: dialogue.Array.size
       value: 6
       objectReference: {fileID: 0}

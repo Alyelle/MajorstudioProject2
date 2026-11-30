@@ -724,32 +724,8 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 519420031}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
-      propertyPath: dialogue.Array.size
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
-      propertyPath: 'dialogue.Array.data[0]'
-      value: Hello dear...
-      objectReference: {fileID: 0}
-    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
-      propertyPath: 'dialogue.Array.data[1]'
-      value: Do you have a moment?
-      objectReference: {fileID: 0}
-    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
-      propertyPath: 'dialogue.Array.data[2]'
-      value: I think you need a little extra help.
-      objectReference: {fileID: 0}
-    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
-      propertyPath: 'dialogue.Array.data[3]'
-      value: Why don't you stay after class for a pop quiz?
-      objectReference: {fileID: 0}
-    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
-      propertyPath: 'dialogue.Array.data[4]'
-      value: I promise it won't take long...
-      objectReference: {fileID: 0}
-    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
-      propertyPath: 'dialogue.Array.data[5]'
-      value: After all, I'm afraid you don't have a choice.
+      propertyPath: nextScene
+      value: LEVEL1
       objectReference: {fileID: 0}
     - target: {fileID: 8028859748517567562, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: m_LocalPosition.x
