@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -10,6 +11,24 @@ public class GameplaySceneManager : MonoBehaviour
     public GameTimer gameTimer;
     public BlinkManager blinkManager;
     public HomeManager homeManager;
+    public GameDialogueManager dialogueManager;
+
+
+
+    // Basic level behaviour
+    public bool addGameplayDelay = false; // KEEP IT IN FALSE FOR NOW. THIS IS NOT IMPLEMENTED.
+    public float gameplayDelay = 1;
+
+
+    // States:
+    // 1. DialogueStarts
+    // 2. SceneStarts
+    // 3. CorrectEndDialogue
+    // 4. IncorrectEndDialogue
+
+    enum State {DIAG_START, GAME_START, DIAG_CORRECT, DIAG_INCORRECT}
+    State state = State.DIAG_START;
+    
 
     void Start()
     {
@@ -22,24 +41,61 @@ public class GameplaySceneManager : MonoBehaviour
         gameTimer.OnGameTimeout.AddListener(GameLost);
         blinkManager.OnEyesBurnt.AddListener(GameLost);
         homeManager.onAllHomesMatching.AddListener(GameWon);
+        
+        if (addGameplayDelay) StartCoroutine(DelayGameplay()); // I wonder if I have to free the coroutines on destroy.
+        else state = State.GAME_START;
+    }
+
+    IEnumerator DelayGameplay()
+    {
+        yield return new WaitForSecondsRealtime(gameplayDelay);
+        state = State.GAME_START;
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        switch (state)
+        {
+            case State.DIAG_CORRECT:
+                if (Mouse.current.leftButton.wasPressedThisFrame)
+                {
+                    GameWonDialogueEnd();
+                }
+                break;
+            case State.DIAG_INCORRECT:
+                if (Mouse.current.leftButton.wasPressedThisFrame)
+                {
+                    GameLostDialogueEnd();
+                }
+                break;
+        }
     }
 
+    // AJ: The submit button should call THESE!!!! (GameLost and GameWon)
     void GameLost()
     {
-        print("you lose lol, reset to the first level");
-        SceneManager.LoadScene(3); // Loads the first level
+        state = State.DIAG_INCORRECT;
+        dialogueManager.IncorrectAnswer();
     }
 
     void GameWon()
     {
+        state = State.DIAG_CORRECT;
+        dialogueManager.CorrectAnswer();
+    }
+
+    void GameWonDialogueEnd()
+    {
         print("you won lol, this is the end");
         LoadNextScene();
+    }
+
+    void GameLostDialogueEnd()
+    {
+        print("you lose lol, reset to the first level");
+        SceneManager.LoadScene(3); // Loads the first level
     }
 
     void LoadNextScene()
