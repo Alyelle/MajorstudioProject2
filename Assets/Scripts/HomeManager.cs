@@ -14,12 +14,6 @@ public class HomeManager : MonoBehaviour
     void Start()
     {
         textboxHomes = transform.GetComponentsInChildren<TextboxHome>().ToList();
-        /*
-        foreach(TextboxHome textboxHome in textboxHomes )
-        {
-            textboxHome.OnMatchSuccess.AddListener(OnMatch);
-        }
-        */
     }
 
     public void OnMatch()
