@@ -16,7 +16,10 @@ public class StartButton : MonoBehaviour
     void StartGame()
     {
         Debug.Log("d");
-        SceneManager.LoadScene(sceneName);
+        // SceneManager.LoadScene(sceneName);
+
+        // hardcoded af
+        Global.sceneManager.ToFirstLevel();
     }
 
 }

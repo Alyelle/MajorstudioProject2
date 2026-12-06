@@ -5,7 +5,6 @@ using UnityEngine.SceneManagement;
 public class RestartManager : MonoBehaviour
 {
     public bool restartToBeginning = true;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         
@@ -19,7 +18,8 @@ public class RestartManager : MonoBehaviour
             // Restart to the First Scene
             if (restartToBeginning)
             {
-                SceneManager.LoadScene(1);
+                // Alex: GLOBAL BAD (I didn't know how awful global variables were in Unity)
+                Global.sceneManager.ToFirstLevel();
             }
             // Restart the Current Scene
             else

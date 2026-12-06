@@ -18,6 +18,8 @@ public class GameplaySceneManager : MonoBehaviour
     // Basic level behaviour
     public bool addGameplayDelay = false; // KEEP IT IN FALSE FOR NOW. THIS IS NOT IMPLEMENTED.
     public float gameplayDelay = 1;
+    public int nextLevel = 1;
+    public bool scarejumpOnLosing = false;
 
 
     // States:
@@ -32,6 +34,11 @@ public class GameplaySceneManager : MonoBehaviour
 
     void Start()
     {
+        Global.sceneManager = new()
+        {
+            nextLevel = nextLevel
+        };
+
         if (shakeManager != null)
         {
             gameplayCursor.GetMousePos = shakeManager.GetGameplayCursor;
@@ -73,11 +80,14 @@ public class GameplaySceneManager : MonoBehaviour
         }
     }
 
-    // AJ: The submit button should call THESE!!!! (GameLost and GameWon)
     void GameLost()
     {
         state = State.DIAG_INCORRECT;
         dialogueManager.IncorrectAnswer();
+        if (scarejumpOnLosing)
+        {
+            Global.sceneManager.ToJumpscare();
+        }
     }
 
     void GameWon()
@@ -89,22 +99,12 @@ public class GameplaySceneManager : MonoBehaviour
     void GameWonDialogueEnd()
     {
         print("you won lol, this is the end");
-        LoadNextScene();
+        Global.sceneManager.ToNextLevel();
     }
 
     void GameLostDialogueEnd()
     {
-        print("you lose lol, reset to the first level");
-        SceneManager.LoadScene(3); // Loads the first level
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
-    void LoadNextScene()
-    {
-        // This function runs for everything except for the last scene (ie END_VICTORY) - 11/30
-        int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
-        if (nextSceneIndex < SceneManager.sceneCountInBuildSettings)
-        {
-            SceneManager.LoadScene(nextSceneIndex);
-        }
-    }
 }

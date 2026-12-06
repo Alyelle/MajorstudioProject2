@@ -85,7 +85,8 @@ public class CutsceneTy : MonoBehaviour
         }
         else
         {
-            SceneManager.LoadScene(nextScene);
+            // BAD BAD BAD
+            Global.sceneManager.ToNextLevel();
         }
     }
 }
