@@ -14,13 +14,9 @@ public class HomeManager : MonoBehaviour
     void Start()
     {
         textboxHomes = transform.GetComponentsInChildren<TextboxHome>().ToList();
-        foreach(TextboxHome textboxHome in textboxHomes )
-        {
-            textboxHome.OnMatchSuccess.AddListener(OnMatch);
-        }
     }
 
-    void OnMatch()
+    public void OnMatch()
     {
         // There HAS to be a way to reduce this code to one line.
         bool allMatching = true;
