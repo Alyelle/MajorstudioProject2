@@ -152,7 +152,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0347cc48b1592bd498f53af76dfbea52, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BlinkManager
-  maxTime: 5
+  maxTime: 10
   button: {fileID: 2466623439979417154}
   screen: {fileID: 0}
   OnEyesBurnt:
