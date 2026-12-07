@@ -1,35 +1,72 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-[RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(MovementManager))]
 public class AwayFromCursor : MonoBehaviour
 {
-    [SerializeField] private float range = 5f;
-    [SerializeField] private float forceStrength = 10f;
+    [Tooltip("The minimum distance from the cursor at which the force will be applied based on this instead of distance. ")]
+    [SerializeField] private float minRange = 0.1f;
+    [SerializeField] private float range = 5000f;
+    [SerializeField] private float forceStrength = 100000f;
 
-    private Rigidbody2D body;
-    private Camera mainCamera;
+    private MovementManager movement;
+    private Canvas canvas;
+    private RectTransform canvasRectTransform;
 
     private void Awake()
     {
-        body = GetComponent<Rigidbody2D>();
-        mainCamera = Camera.main;
+        // Initiating Variables
+        movement = GetComponent<MovementManager>();
+        canvas = GetComponentInParent<Canvas>();
+        if (canvas != null)
+        {
+            canvasRectTransform = canvas.transform as RectTransform;
+        }
     }
 
     private void FixedUpdate()
     {
+        // Conditions all needed for the function that gets mouse position
+        if (!movement.isActiveAndEnabled)
+        {
+            return;
+        }
+        
         Mouse mouse = Mouse.current;
-        if (mouse == null || mainCamera == null)
+        if (mouse == null)
+        {
+            return;
+        }
+        if (canvasRectTransform == null)
         {
             return;
         }
 
+        Camera eventCamera = null;
+        if (canvas.renderMode != RenderMode.ScreenSpaceOverlay)
+        {
+            eventCamera = canvas.worldCamera;
+            if (eventCamera == null)
+            {
+                eventCamera = Camera.main;
+            }
+            if (eventCamera == null)
+            {
+                return;
+            }
+        }
+        
         // Script uses its own reference to the device's mouse
-        Vector3 mouseScreenPosition = mouse.position.ReadValue();
-        mouseScreenPosition.z = transform.position.z - mainCamera.transform.position.z;
-        Vector2 mouseWorldPosition = mainCamera.ScreenToWorldPoint(mouseScreenPosition);
+        if (!RectTransformUtility.ScreenPointToWorldPointInRectangle(
+                canvasRectTransform,
+                mouse.position.ReadValue(),
+                eventCamera,
+                out Vector3 mouseWorldPosition))
+        {
+            return;
+        }
 
-        Vector2 away = (Vector2)transform.position - mouseWorldPosition;
+        Vector2 away = (Vector2)transform.position - (Vector2)mouseWorldPosition;
         float distance = away.magnitude;
 
         if (distance == 0f || distance > range)
@@ -38,7 +75,7 @@ public class AwayFromCursor : MonoBehaviour
         }
 
         // Divide by distance so the repelling force gets weaker farther from the source.
-        float force = forceStrength / Mathf.Max(distance, 0.1f);
-        body.AddForce(away.normalized * force);
+        float force = forceStrength / Mathf.Max(distance, minRange);
+        movement.AddForce(away.normalized * force);
     }
 }
