@@ -24,6 +24,14 @@ public class GlitchyImage : MonoBehaviour
     [Header("Debugging")]
     [SerializeField] private bool pressGtoGlitch = false;
 
+    [Header("Frequency")]
+    [SerializeField] private bool constantGlitch = false;
+    [SerializeField] private float frequency = 5;
+    [SerializeField] private float frequencyError = 2;
+
+
+    
+
     private float timer;
     private float glitchDuration;
     private bool isGlitching;
@@ -36,6 +44,12 @@ public class GlitchyImage : MonoBehaviour
             (pressGtoGlitch && Keyboard.current != null && Keyboard.current.gKey.wasPressedThisFrame))
         {
             Glitch();
+        }
+
+        else if (constantGlitch)
+        {
+            timer -= Time.deltaTime;
+            if (timer <= 0) Glitch();
         }
     }
 
@@ -66,6 +80,9 @@ public class GlitchyImage : MonoBehaviour
             {
                 count = 0;
                 isGlitching = false;
+
+                // timeout for next glitch
+                timer = Random.Range(frequency-frequencyError, frequency+frequencyError);
                 return;
             }
         }

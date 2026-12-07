@@ -66,7 +66,7 @@ EditorBuildSettings:
     path: Assets/Scenes/AJTesting/LEVEL3.unity
     guid: 0dc05d80514dda74c81b53de2090f132
   - enabled: 0
-    path: Assets/Scenes/LEVEL2.unity
+    path: Assets/Scenes/AJTesting/LEVEL2.unity
     guid: d397390a6d7220e419f650296273c095
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
