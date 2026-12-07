@@ -694,7 +694,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3213211425089356083, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -800,15 +800,15 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &1248375493 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3213211425089356083, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+  m_CorrespondingSourceObject: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
   m_PrefabInstance: {fileID: 1134614095}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a629aa8ba57a1546b19812c544fb1d7, type: 3}
+  m_Script: {fileID: 11500000, guid: 6bb2ec0c382027344b8aa71298efb5ad, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DVDBounce
+  m_EditorClassIdentifier: '::'
 --- !u!1001 &1519384334
 PrefabInstance:
   m_ObjectHideFlags: 0
