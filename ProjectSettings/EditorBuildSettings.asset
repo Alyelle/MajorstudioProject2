@@ -18,6 +18,27 @@ EditorBuildSettings:
     path: Assets/Scenes/levels/1_calm.unity
     guid: 6e31bc48da5e4264c82923ae827ef1e5
   - enabled: 1
+    path: Assets/Scenes/levels/2_calm.unity
+    guid: ae15f7a1ba6ad1d43b49c30f8e53b729
+  - enabled: 1
+    path: Assets/Scenes/levels/3_impossible.unity
+    guid: 49ff0343b22f6584facbc965ddd7f1de
+  - enabled: 1
+    path: Assets/Scenes/levels/4_cutscene.unity
+    guid: 7cdbdeae5a6de4e428013b0dc31f09c5
+  - enabled: 1
+    path: Assets/Scenes/levels/5_start_over.unity
+    guid: dfcb6e94d4d6ab2449ee20f36a549a5b
+  - enabled: 1
+    path: Assets/Scenes/levels/6_cheater_lesson.unity
+    guid: fa042b39342c7c94bb3a8f4f34ae983b
+  - enabled: 1
+    path: Assets/Scenes/levels/7_cheater_lesson.unity
+    guid: 2092e0396334dd04394153d9c87e2025
+  - enabled: 1
+    path: Assets/Scenes/levels/8_cutscene.unity
+    guid: 40588f3ecb11d154e9a79c5962c32954
+  - enabled: 1
     path: Assets/Scenes/END_VICTORY.unity
     guid: 2e69f9d7ad620d643ab4cee740f98ff6
   - enabled: 0

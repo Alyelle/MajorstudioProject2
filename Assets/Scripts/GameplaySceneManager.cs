@@ -19,7 +19,10 @@ public class GameplaySceneManager : MonoBehaviour
     public bool addGameplayDelay = false; // KEEP IT IN FALSE FOR NOW. THIS IS NOT IMPLEMENTED.
     public float gameplayDelay = 1;
     public int nextLevel = 1;
-    public bool scarejumpOnLosing = false;
+    // public bool scarejumpOnLosing = false;
+
+    public enum LosingAction {DIAG_REPEAT, JUMPSCARE, DIAG_NEXT, NEXT}
+    public LosingAction losingAction;
 
 
     // States:
@@ -82,12 +85,30 @@ public class GameplaySceneManager : MonoBehaviour
 
     void GameLost()
     {
-        state = State.DIAG_INCORRECT;
-        dialogueManager.IncorrectAnswer();
-        if (scarejumpOnLosing)
+        switch (losingAction)
         {
-            Global.sceneManager.ToJumpscare();
+            case LosingAction.DIAG_REPEAT:
+                state = State.DIAG_INCORRECT;
+                dialogueManager.IncorrectAnswer();
+                break;
+            case LosingAction.JUMPSCARE:
+                Global.sceneManager.ToJumpscare();
+                break;
+            case LosingAction.NEXT:
+                Global.sceneManager.ToNextLevel();
+                break;
+            case LosingAction.DIAG_NEXT:
+                state = State.DIAG_CORRECT;
+                dialogueManager.IncorrectAnswer();
+                break;
         }
+
+        // state = State.DIAG_INCORRECT;
+        // dialogueManager.IncorrectAnswer();
+        // if (scarejumpOnLosing)
+        // {
+        //     Global.sceneManager.ToJumpscare();
+        // }
     }
 
     void GameWon()
@@ -98,7 +119,7 @@ public class GameplaySceneManager : MonoBehaviour
 
     void GameWonDialogueEnd()
     {
-        print("you won lol, this is the end");
+        // print("you won lol, this is the end");
         Global.sceneManager.ToNextLevel();
     }
 
