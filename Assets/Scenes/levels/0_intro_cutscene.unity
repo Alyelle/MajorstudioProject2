@@ -1030,6 +1030,18 @@ PrefabInstance:
       propertyPath: audioSrc
       value: 
       objectReference: {fileID: 1462787834}
+    - target: {fileID: 6916963111786388976, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6916963111786388976, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 6916963111786388976, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     - target: {fileID: 8028859748517567562, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.43626

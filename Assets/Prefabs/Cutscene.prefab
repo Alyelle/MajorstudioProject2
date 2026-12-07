@@ -41,6 +41,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8028859748517567562}
     m_Modifications:
+    - target: {fileID: 890273989512931801, guid: 994ad384b3635cb468130b40ac76ccc3, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 890273989512931801, guid: 994ad384b3635cb468130b40ac76ccc3, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 890273989512931801, guid: 994ad384b3635cb468130b40ac76ccc3, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     - target: {fileID: 2272440437056161856, guid: 994ad384b3635cb468130b40ac76ccc3, type: 3}
       propertyPath: nextScene
       value: LEVEL1

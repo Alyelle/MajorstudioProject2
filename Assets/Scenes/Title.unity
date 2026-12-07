@@ -267,6 +267,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: tv_overlay
       objectReference: {fileID: 0}
+    - target: {fileID: 6138025572665184594, guid: ba7b661501ee2b1499025a14ec758fd8, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6138025572665184594, guid: ba7b661501ee2b1499025a14ec758fd8, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 3840
+      objectReference: {fileID: 0}
+    - target: {fileID: 6138025572665184594, guid: ba7b661501ee2b1499025a14ec758fd8, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 2160
+      objectReference: {fileID: 0}
     - target: {fileID: 6154869624400515402, guid: ba7b661501ee2b1499025a14ec758fd8, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -541,6 +553,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 82f155329de005c488cdb45de1762325, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuManager
+  nextLevel: 0
 --- !u!1001 &2133969837
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -703,6 +716,18 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 1672288064}
+    - target: {fileID: 5964261534345120869, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5964261534345120869, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 5964261534345120869, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     - target: {fileID: 7425610699002791331, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
       propertyPath: m_Pivot.x
       value: 0
