@@ -12,7 +12,8 @@ public class GameTimer : MonoBehaviour
     private bool disabled = false;
     void SetVisuals() // Maybe replace by a SetTime(time) function that handles everything
     {
-        image.fillAmount = time / totalTime;
+        float x = time / totalTime;
+        image.fillAmount = x; // why did I do this lol
 
     }
     void Start()

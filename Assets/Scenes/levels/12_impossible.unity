@@ -146,6 +146,10 @@ PrefabInstance:
       propertyPath: matchID
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: 3
@@ -234,6 +238,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -255,6 +287,10 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -343,6 +379,34 @@ PrefabInstance:
     - target: {fileID: 6915158715747620803, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Name
       value: die
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -482,6 +546,10 @@ PrefabInstance:
       propertyPath: matchID
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: deserve
@@ -570,6 +638,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: deserve
       objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -591,6 +687,10 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -679,6 +779,34 @@ PrefabInstance:
     - target: {fileID: 6915158715747620803, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Name
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -803,6 +931,10 @@ PrefabInstance:
       propertyPath: matchID
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: 6
@@ -890,6 +1022,34 @@ PrefabInstance:
     - target: {fileID: 6915158715747620803, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Name
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1023,6 +1183,10 @@ PrefabInstance:
       propertyPath: moveBehaviour
       value: 
       objectReference: {fileID: 1051350120}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: 1
@@ -1111,6 +1275,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1122,7 +1314,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 1051350119}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7a629aa8ba57a1546b19812c544fb1d7, type: 3}
   m_Name: 
@@ -1143,6 +1335,10 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -1232,6 +1428,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: long
       objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1253,6 +1477,10 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -1342,6 +1570,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1366,6 +1622,10 @@ PrefabInstance:
     - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Enabled
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
       objectReference: {fileID: 0}
     - target: {fileID: 3213211425089356083, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Enabled
@@ -1459,9 +1719,37 @@ PrefabInstance:
       propertyPath: m_Name
       value: cheaters
       objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2062,6 +2350,10 @@ PrefabInstance:
       propertyPath: matchID
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: death
@@ -2150,6 +2442,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: death
       objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2166,6 +2486,10 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -2255,6 +2579,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: to
       objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2271,6 +2623,10 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -2359,6 +2715,34 @@ PrefabInstance:
     - target: {fileID: 6915158715747620803, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Name
       value: horrible
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2377,6 +2761,10 @@ PrefabInstance:
       propertyPath: matchID
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 1000000
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: a
@@ -2464,6 +2852,34 @@ PrefabInstance:
     - target: {fileID: 6915158715747620803, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Name
       value: a
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maxSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: minSpeed
+      value: 600
+      objectReference: {fileID: 0}
+    - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: maximumSpeed
+      value: 1600
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequency
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: constantGlitch
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: pressGtoGlitch
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2608,6 +3024,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 390
       objectReference: {fileID: 0}
+    - target: {fileID: 2089038036739356554, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: maxTime
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 2113085243153126643, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -2671,6 +3091,10 @@ PrefabInstance:
     - target: {fileID: 6076700774769588432, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7814740184070533490, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: totalTime
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: startDiag.text

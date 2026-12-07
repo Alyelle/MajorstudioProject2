@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
@@ -27,6 +28,11 @@ public class BlinkManager : MonoBehaviour
         timer = maxTime;
     }
 
+//     function easeInExpo(x: number): number {
+// return x === 0 ? 0 : Math.pow(2, 10 * x - 10);
+
+// }
+
     void SetIntensity(float _intensity)
     {
         if (_intensity > 1) 
@@ -37,8 +43,10 @@ public class BlinkManager : MonoBehaviour
         }
 
         intensity = _intensity;
+        float x = _intensity==0? 0 : MathF.Pow(2, 10*_intensity-10);  //source: https://easings.net/#easeInExpo
+        
         // There HAS to be a better way to do this... right?
-        screen.color = new Color(screen.color.r, screen.color.g, screen.color.b, _intensity); 
+        screen.color = new Color(screen.color.r, screen.color.g, screen.color.b, x); 
     }
 
 
