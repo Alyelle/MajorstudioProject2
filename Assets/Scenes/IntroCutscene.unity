@@ -986,6 +986,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1462787834}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: nextScene
+      value: 1_calm
+      objectReference: {fileID: 0}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.size
       value: 6
       objectReference: {fileID: 0}

@@ -1032,23 +1032,23 @@ PrefabInstance:
       objectReference: {fileID: 1462787834}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[0].text
-      value: See?
+      value: 'You didn''t calculate yourself, did you? '
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[1].text
-      value: The problem with cheating is, you become incompetent.
+      value: You cheated.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[2].text
-      value: You forget how to think.
+      value: Do you know what happens to kids who cheat?
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[3].text
-      value: After all, I'm afraid you don't have a choice.
+      value: Let me demonstrate.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[4].text
@@ -1061,19 +1061,19 @@ PrefabInstance:
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[0].voice
       value: 
-      objectReference: {fileID: 8300000, guid: e109248eff6f0124aa0709978fd7ac00, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[1].voice
       value: 
-      objectReference: {fileID: 8300000, guid: d7788360743894942bf1493e9e7f2d2b, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[2].voice
       value: 
-      objectReference: {fileID: 8300000, guid: 3817cce73832b4d46a1effc3cc501765, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[3].voice
       value: 
-      objectReference: {fileID: 8300000, guid: e59bf8fad6d15924bb6a5dbfa41aa79f, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[4].voice
       value: 
