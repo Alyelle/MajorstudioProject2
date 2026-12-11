@@ -35,6 +35,12 @@ public class GlitchyImage : MonoBehaviour
     private float timer;
     private float glitchDuration;
     private bool isGlitching;
+    private Vector2 originalVisualsPosition;
+
+    private void Awake()
+    {
+        originalVisualsPosition = visuals.anchoredPosition;
+    }
 
     private void Update()
     {
@@ -80,6 +86,7 @@ public class GlitchyImage : MonoBehaviour
             {
                 count = 0;
                 isGlitching = false;
+                visuals.anchoredPosition = originalVisualsPosition;
 
                 // timeout for next glitch
                 timer = Random.Range(frequency-frequencyError, frequency+frequencyError);
