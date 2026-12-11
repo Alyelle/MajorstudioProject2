@@ -131,6 +131,14 @@ PrefabInstance:
       propertyPath: matchID
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: range
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: 4
@@ -221,11 +229,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxSpeed
-      value: 1000
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: minSpeed
-      value: 400
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
@@ -267,6 +275,14 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: range
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -358,11 +374,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxSpeed
-      value: 1000
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: minSpeed
-      value: 400
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
@@ -384,6 +400,14 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: range
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -475,11 +499,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxSpeed
-      value: 1000
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: minSpeed
-      value: 400
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
@@ -511,6 +535,14 @@ PrefabInstance:
       propertyPath: moveBehaviour
       value: 
       objectReference: {fileID: 1248375493}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: range
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: 1
@@ -601,11 +633,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxSpeed
-      value: 1000
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: minSpeed
-      value: 400
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
@@ -892,6 +924,14 @@ PrefabInstance:
       propertyPath: matchID
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: range
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
       value: 3
@@ -982,11 +1022,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxSpeed
-      value: 1000
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: minSpeed
-      value: 400
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
@@ -1008,6 +1048,14 @@ PrefabInstance:
     - target: {fileID: -1491670138335629910, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: matchID
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: range
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: forceStrength
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -1099,11 +1147,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxSpeed
-      value: 1000
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7861086609969598562, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: minSpeed
-      value: 400
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
@@ -1305,7 +1353,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7814740184070533490, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: totalTime
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: startDiag.text
@@ -1335,6 +1383,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9047381661890971539, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 1585638478}
     - target: {fileID: 9211944968767273087, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_Name
       value: LevelPrefab

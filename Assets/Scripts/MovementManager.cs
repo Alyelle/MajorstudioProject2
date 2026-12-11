@@ -8,10 +8,10 @@ public class MovementManager : MonoBehaviour
     private Vector2 accumulatedForce;
     [SerializeField] private float maximumSpeed = 800f;
 
-    private const float top = 1080;
-    private const float bottom = 0;
-    private const float left = 0;
-    private const float right = 1920;
+    private const float top = 5.4f;
+    private const float bottom = -5.4f;
+    private const float left = -9.6f;
+    private const float right = 9.6f;
 
     private Rigidbody2D rb;
 
