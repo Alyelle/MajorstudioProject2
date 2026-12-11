@@ -7,6 +7,7 @@ public class TextboxHome : MonoBehaviour
 {
     private RectTransform rectTransform;
     private BoxCollider2D collider;
+    private Textbox snappedTextbox;
     public bool matched = false;
     public UnityEvent OnMatchSuccess = new(); // set by code in the HomeManager
     public int matchID;
@@ -19,17 +20,28 @@ public class TextboxHome : MonoBehaviour
         collider.size = rectTransform.rect.size;
     }
 
-    public bool CheckMatch(int id)
+    public void SetTextbox(Textbox textbox)
     {
-        if (matchID == id)
+        snappedTextbox = textbox;
+    }
+
+    public void RemoveTextbox(Textbox textbox)
+    {
+        if (snappedTextbox == textbox)
         {
-            matched = true;
+            snappedTextbox = null;
+            matched = false;
+        }
+    }
+
+    public bool CheckMatch()
+    {
+        bool wasMatched = matched;
+        matched = snappedTextbox != null && matchID == snappedTextbox.matchID;
+        if (matched && !wasMatched)
+        {
             OnMatchSuccess.Invoke();
-            return true;
         }
-        else
-        {
-            return false;
-        }
+        return matched;
     }
 }

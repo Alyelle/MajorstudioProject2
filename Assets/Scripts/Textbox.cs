@@ -69,6 +69,7 @@ public class Textbox : MonoBehaviour
 
     public void OnMouseClick()
     {
+        if (textboxHome != null) textboxHome.RemoveTextbox(this);
         if (moveBehaviour != null) moveBehaviour.enabled = false;
         isDragging = true;
         if (canvas != null)
@@ -92,7 +93,7 @@ public class Textbox : MonoBehaviour
         bool willMoveFlag = true;
         if (isDragging && isOverlapping && textboxHome != null)
         {
-            textboxHome.CheckMatch(matchID);
+            textboxHome.SetTextbox(this);
             willMoveFlag = false;
             transform.position = textboxHome.transform.position;
         }

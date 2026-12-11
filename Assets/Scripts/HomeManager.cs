@@ -22,10 +22,9 @@ public class HomeManager : MonoBehaviour
         bool allMatching = true;
         foreach(TextboxHome textboxHome in textboxHomes )
         {
-            if (!textboxHome.matched)
+            if (!textboxHome.CheckMatch())
             {
                 allMatching = false;
-                break;
             }
         }
         if (allMatching) onAllHomesMatching.Invoke();
