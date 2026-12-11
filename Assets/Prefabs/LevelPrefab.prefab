@@ -793,7 +793,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -378, y: 328}
+  m_AnchoredPosition: {x: -283, y: 260}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2814633930321755730
@@ -1149,6 +1149,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2113085243153126643}
     m_Modifications:
+    - target: {fileID: 1317696528486466748, guid: d81a91a5af077c946ae24c8367adfd88, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -3.49
+      objectReference: {fileID: 0}
     - target: {fileID: 5940437477794505465, guid: d81a91a5af077c946ae24c8367adfd88, type: 3}
       propertyPath: m_Name
       value: LevelVisuals
@@ -1193,10 +1197,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8359401245510712938, guid: d81a91a5af077c946ae24c8367adfd88, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -5608819318807225731, guid: 60ce42e392c02e9418df06fb44767d80, type: 3}
+    - target: {fileID: 8606655525709442185, guid: d81a91a5af077c946ae24c8367adfd88, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.33969826
+      objectReference: {fileID: 0}
+    - target: {fileID: 8606655525709442185, guid: d81a91a5af077c946ae24c8367adfd88, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.33969826
+      objectReference: {fileID: 0}
+    - target: {fileID: 8606655525709442185, guid: d81a91a5af077c946ae24c8367adfd88, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.90586203
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1298,6 +1310,14 @@ PrefabInstance:
     - target: {fileID: 5644118157881986208, guid: 834f2a125d56736408f9ef3c1a77b483, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6283751849971669600, guid: 834f2a125d56736408f9ef3c1a77b483, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 1366
+      objectReference: {fileID: 0}
+    - target: {fileID: 6283751849971669600, guid: 834f2a125d56736408f9ef3c1a77b483, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 564
       objectReference: {fileID: 0}
     - target: {fileID: 6895699455122862199, guid: 834f2a125d56736408f9ef3c1a77b483, type: 3}
       propertyPath: OnPress.m_PersistentCalls.m_Calls.Array.data[0].m_Target
