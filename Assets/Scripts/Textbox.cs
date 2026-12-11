@@ -92,14 +92,9 @@ public class Textbox : MonoBehaviour
         bool willMoveFlag = true;
         if (isDragging && isOverlapping && textboxHome != null)
         {
-            // transform.SetParent(textboxHome.transform, false); // false to snap
-            // transform.localPosition = Vector3.zero;
-            if (textboxHome.CheckMatch(matchID))
-            {
-                willMoveFlag = false;
-                transform.position = textboxHome.transform.position;
-            }
-            
+            textboxHome.CheckMatch(matchID);
+            willMoveFlag = false;
+            transform.position = textboxHome.transform.position;
         }
         isDragging = false;
         if (moveBehaviour != null && willMoveFlag) moveBehaviour.enabled = true;
