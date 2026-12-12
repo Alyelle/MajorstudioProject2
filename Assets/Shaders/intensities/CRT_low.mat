@@ -39,7 +39,7 @@ Material:
     m_Floats:
     - _blur_offset: 0
     - _number_of_scanlines: 106.4
-    - _scan_lines_speed: 0.064
+    - _scan_lines_speed: 0.25
     m_Colors:
     - _color: {r: 1, g: 1, b: 1, a: 1}
     - _scanline_color: {r: 0.9433962, g: 0.9433962, b: 0.9433962, a: 1}

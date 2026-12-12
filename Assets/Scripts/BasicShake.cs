@@ -12,6 +12,7 @@ public class BasicShake : MonoBehaviour
     float _t;
     void Start()
     {
+        if (time == 0) return;
         
         _startPos = transform.position;
         _lastPos = _startPos;
@@ -21,6 +22,8 @@ public class BasicShake : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+        if (time == 0) return;
         
         transform.position = _lastPos + (_nextPos-_lastPos) * EaseInOutSine(_t/time);
         _t += Time.deltaTime;

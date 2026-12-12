@@ -8,7 +8,7 @@ public class ShaderSetter : MonoBehaviour
 
     // public ScriptableRendererFeature fullScreenShader;
     public RenderPipelineAsset renderPipelineAsset;
-    public Material material;
+    // public Material material;
     // public Material material;
     void Start()
     {
@@ -18,8 +18,8 @@ public class ShaderSetter : MonoBehaviour
             QualitySettings.renderPipeline = renderPipelineAsset;
         }
         
-        material.SetColor("scanline_color", new Color(0, 0, 0));
-        print("material: " + material.GetColor("scanline_color"));
+        // material.SetColor("scanline_color", new Color(0, 0, 0));
+        // print("material: " + material.GetColor("scanline_color"));
         // GraphicsSettings.re
         // fullScreenShader.SetActive(true);
     }
