@@ -8,6 +8,7 @@ public class Textbox : MonoBehaviour
     #region Serialized
     public int matchID;
     public MonoBehaviour moveBehaviour; // handles DVD movement, or whatever movement we want
+    [SerializeField] private RectTransform visuals;
     #endregion
 
     #region Variables
@@ -16,6 +17,7 @@ public class Textbox : MonoBehaviour
     private RectTransform rectTransform;
     private BoxCollider2D collider;
     private Rigidbody2D rb;
+    
 
     // Parent UI Canvas
     private Canvas canvas;
@@ -32,7 +34,7 @@ public class Textbox : MonoBehaviour
     void Start()
     {
         // RectTransform
-        rectTransform = GetComponent<RectTransform>();
+        rectTransform = visuals;
 
         // Collider
         collider = GetComponent<BoxCollider2D>();

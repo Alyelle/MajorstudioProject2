@@ -2815,6 +2815,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9047381661890971539, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 1585638478}
     - target: {fileID: 9211944968767273087, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_Name
       value: LevelPrefab

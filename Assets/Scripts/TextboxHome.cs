@@ -5,7 +5,7 @@ using UnityEngine.Events;
 [RequireComponent(typeof(BoxCollider2D))]
 public class TextboxHome : MonoBehaviour
 {
-    private RectTransform rectTransform;
+    [SerializeField] private RectTransform rectTransform;
     private BoxCollider2D collider;
     private Textbox snappedTextbox;
     public bool matched = false;
@@ -14,7 +14,7 @@ public class TextboxHome : MonoBehaviour
     
     void Start()
     {
-        rectTransform = GetComponent<RectTransform>();
+        // rectTransform = GetComponent<RectTransform>();
         collider = GetComponent<BoxCollider2D>();
         collider.isTrigger = true;
         collider.size = rectTransform.rect.size;
