@@ -14,6 +14,7 @@ public class BlinkManager : MonoBehaviour
     public float maxTime = 5;
     public GameButton button;
     public Image screen;
+    public Material blur;
 
     public UnityEvent OnEyesBurnt = new();
 
@@ -26,6 +27,7 @@ public class BlinkManager : MonoBehaviour
     void Reset()
     {
         timer = maxTime;
+        disabled = false;
     }
 
 //     function easeInExpo(x: number): number {
@@ -46,7 +48,8 @@ public class BlinkManager : MonoBehaviour
         float x = _intensity==0? 0 : MathF.Pow(2, 10*_intensity-10);  //source: https://easings.net/#easeInExpo
         
         // There HAS to be a better way to do this... right?
-        screen.color = new Color(screen.color.r, screen.color.g, screen.color.b, x); 
+        if (screen!= null) screen.color = new Color(screen.color.r, screen.color.g, screen.color.b, x);
+        if (blur!= null) blur.SetFloat("_BlurAmount", x * 0.1f);
     }
 
 

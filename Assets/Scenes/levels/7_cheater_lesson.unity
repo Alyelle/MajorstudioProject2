@@ -2253,7 +2253,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7371062423388816951, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: time
-      value: 0.1
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 7371062423388816951, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: distance.x

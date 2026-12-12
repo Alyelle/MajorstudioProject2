@@ -242,19 +242,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: frequency
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: constantGlitch
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxDisplacement
-      value: 100
+      value: 10000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -379,19 +383,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: frequency
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: constantGlitch
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxDisplacement
-      value: 100
+      value: 10000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -642,19 +650,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: frequency
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: constantGlitch
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxDisplacement
-      value: 100
+      value: 10000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -895,19 +907,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: frequency
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: constantGlitch
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxDisplacement
-      value: 100
+      value: 10000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1044,11 +1060,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: frequency
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Enabled
@@ -1059,8 +1075,12 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxDisplacement
-      value: 100
+      value: 10000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1185,19 +1205,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: frequency
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: constantGlitch
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxDisplacement
-      value: 100
+      value: 10000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1388,7 +1412,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 5.4
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -1581,19 +1605,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: frequency
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: constantGlitch
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxDisplacement
-      value: 100
+      value: 10000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1718,19 +1746,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 10
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: frequency
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: constantGlitch
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
+      propertyPath: frequencyError
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maxDisplacement
-      value: 100
+      value: 10000
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1871,14 +1903,6 @@ PrefabInstance:
       propertyPath: shakeManager
       value: 
       objectReference: {fileID: 0}
-    - target: {fileID: 2004150748909891716, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 762
-      objectReference: {fileID: 0}
-    - target: {fileID: 2004150748909891716, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 390
-      objectReference: {fileID: 0}
     - target: {fileID: 2113085243153126643, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1935,18 +1959,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 5084939492792827076, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.31842127
-      objectReference: {fileID: 0}
-    - target: {fileID: 5084939492792827076, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.31842127
-      objectReference: {fileID: 0}
-    - target: {fileID: 5084939492792827076, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.8491234
-      objectReference: {fileID: 0}
     - target: {fileID: 5161603506974995374, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_text
       value: Cheaters deserve to die.
@@ -1962,6 +1974,30 @@ PrefabInstance:
     - target: {fileID: 6076700774769588432, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553754614358208444, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: time
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553754614358208444, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: distance.x
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6553754614358208444, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: distance.y
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7371062423388816951, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: time
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7371062423388816951, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: distance.x
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7371062423388816951, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: distance.y
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 7799126430335526354, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_Pivot.x

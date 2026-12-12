@@ -13,6 +13,7 @@ public class GameplaySceneManager : MonoBehaviour
     public HomeManager homeManager;
     public GameDialogueManager dialogueManager;
     public Canvas canvas;
+    public Camera realCamera;
 
 
 
@@ -50,9 +51,10 @@ public class GameplaySceneManager : MonoBehaviour
         else gameplayCursor.GetMousePos = GetMousePos;
         
         gameTimer.OnGameTimeout.AddListener(GameLost);
-        blinkManager.OnEyesBurnt.AddListener(GameLost);
+        // blinkManager.OnEyesBurnt.AddListener(GameLost);
         homeManager.onAllHomesMatching.AddListener(GameWon);
-        canvas.worldCamera = Camera.main;
+        if (canvas.worldCamera == null) canvas.worldCamera = Camera.main;
+        if (realCamera == null) canvas.worldCamera = Camera.main;
         
         if (addGameplayDelay) StartCoroutine(DelayGameplay()); // I wonder if I have to free the coroutines on destroy.
         else state = State.GAME_START;
@@ -63,7 +65,7 @@ public class GameplaySceneManager : MonoBehaviour
         Vector3 pos = Mouse.current.position.ReadValue();
         pos.z = 10;
         // print(pos);
-        return Camera.main.ScreenToWorldPoint(pos);
+        return realCamera.ScreenToWorldPoint(pos);
     }
 
     IEnumerator DelayGameplay()

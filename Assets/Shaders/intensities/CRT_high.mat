@@ -37,8 +37,8 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _blur_offset: 0.00122
-    - _number_of_scanlines: 34.8
+    - _blur_offset: 0.002
+    - _number_of_scanlines: 50.4
     - _scan_lines_speed: 0.083
     m_Colors:
     - _color: {r: 1, g: 1, b: 1, a: 1}
