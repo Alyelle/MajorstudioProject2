@@ -54,7 +54,7 @@ public class GameplaySceneManager : MonoBehaviour
         // blinkManager.OnEyesBurnt.AddListener(GameLost);
         homeManager.onAllHomesMatching.AddListener(GameWon);
         if (canvas.worldCamera == null) canvas.worldCamera = Camera.main;
-        if (realCamera == null) canvas.worldCamera = Camera.main;
+        if (realCamera == null) realCamera = Camera.main;
         
         if (addGameplayDelay) StartCoroutine(DelayGameplay()); // I wonder if I have to free the coroutines on destroy.
         else state = State.GAME_START;

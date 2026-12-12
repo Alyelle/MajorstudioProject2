@@ -142,11 +142,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: forceStrength
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
-      value: Playing
+      value: playing
       objectReference: {fileID: 0}
     - target: {fileID: 5853571818195911256, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Pivot.x
@@ -242,7 +242,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -332,11 +332,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 497
+      value: 604.94666
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -442
+      value: -334.0533
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -388,11 +388,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: forceStrength
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
-      value: Cheater
+      value: cheater
       objectReference: {fileID: 0}
     - target: {fileID: 5853571818195911256, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Pivot.x
@@ -488,7 +488,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -670,11 +670,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 412
+      value: 456.89325
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -872
+      value: -656.1067
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -771,11 +771,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -295.99997
+      value: -467
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -872
+      value: -656.1067
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -830,7 +830,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: forceStrength
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3213211425089356083, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Enabled
@@ -934,7 +934,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 9134808919725341297, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Enabled
@@ -961,24 +961,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6bb2ec0c382027344b8aa71298efb5ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
---- !u!1 &1344314557 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3943144084057259974, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-  m_PrefabInstance: {fileID: 6959061661406769147}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1344314561
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1344314557}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f6bc1e1ff57d73a45aa033f495bf88d4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShaderSetter
-  renderPipelineAsset: {fileID: 11400000, guid: 723ddfc20a6d4c64e89919381bcc0f7c, type: 2}
 --- !u!1001 &1519384334
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1057,11 +1039,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 41.000004
+      value: 70
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -437
+      value: -329.05334
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1240,11 +1222,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: forceStrength
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
-      value: Is
+      value: is
       objectReference: {fileID: 0}
     - target: {fileID: 5853571818195911256, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_Pivot.x
@@ -1340,7 +1322,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1365,7 +1347,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 703021006742183517, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: forceStrength
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3962510490967731133, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: m_text
@@ -1465,7 +1447,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7947811326148425271, guid: 1f02558945723284bba28f6528e3d602, type: 3}
       propertyPath: maximumSpeed
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1555,11 +1537,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -430
+      value: -471.8933
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -442
+      value: -334.05334
       objectReference: {fileID: 0}
     - target: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1684,11 +1666,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6553754614358208444, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: distance.x
-      value: 0.05
+      value: 0.02
       objectReference: {fileID: 0}
     - target: {fileID: 6553754614358208444, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: distance.y
-      value: 0.05
+      value: 0.02
       objectReference: {fileID: 0}
     - target: {fileID: 7371062423388816951, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: time
@@ -1696,11 +1678,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7371062423388816951, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: distance.x
-      value: 0.1
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 7371062423388816951, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: distance.y
-      value: 0.1
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: startDiag.text
@@ -1774,10 +1756,7 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8054599110753993078, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       insertIndex: 0
       addedObject: {fileID: 736789100}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3943144084057259974, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1344314561}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
 --- !u!224 &6959061661406769148 stripped
 RectTransform:
