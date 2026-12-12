@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(RectTransform))]
@@ -25,9 +26,13 @@ public class Textbox : MonoBehaviour
     // TextboxHome
     private TextboxHome textboxHome;
 
+    private List<TextboxHome> textboxHomes = new ();
+
     // States
     private bool isDragging;
     private bool isOverlapping;
+
+    private bool connected = false;
 
 #endregion
 
@@ -48,31 +53,55 @@ public class Textbox : MonoBehaviour
         // Canvas
         canvas = GetComponentInParent<Canvas>();
 
-        if (moveBehaviour != null) moveBehaviour.enabled = true;
+        if (moveBehaviour != null) 
+        {
+            connected = false;  
+            moveBehaviour.enabled = true;
+        }
+    }
+
+    void Update()
+    {
+        if (connected)
+        {
+            transform.position = textboxHome.transform.position;
+        }
     }
 
     void OnTriggerEnter2D(Collider2D collision) 
     {
         if (collision.TryGetComponent<TextboxHome>(out TextboxHome aux))
         {
-            isOverlapping = true;
-            textboxHome = aux;
+            // isOverlapping = true;
+            textboxHomes.Add(aux);
+            // textboxHome = aux;
         }
     }
 
     void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.GetComponent<TextboxHome>() == textboxHome)
-        {
-            isOverlapping = false;
-            textboxHome = null;
-        }
+        TextboxHome aux = collision.GetComponent<TextboxHome>();
+        textboxHomes.Remove(aux);
+        // if (aux == textboxHome)
+        // {
+        //     isOverlapping = false;
+        //     // textboxHome = null;
+        // }
     }
 
     public void OnMouseClick()
     {
-        if (textboxHome != null) textboxHome.RemoveTextbox(this);
-        if (moveBehaviour != null) moveBehaviour.enabled = false;
+        // clicking a connected textbox
+        if (textboxHome != null) 
+        {
+            connected = false;
+            textboxHome.RemoveTextbox(this);
+        }
+        // clicking any textbox
+        if (moveBehaviour != null) 
+        {
+            moveBehaviour.enabled = false;
+        }
         isDragging = true;
         if (canvas != null)
         {
@@ -89,18 +118,36 @@ public class Textbox : MonoBehaviour
         }
     }
 
+    TextboxHome GetClosest()
+    {
+        TextboxHome closest = textboxHomes[0];
+        foreach (TextboxHome th in textboxHomes)
+        {
+            if (Vector2.Distance(th.transform.position, transform.position) < Vector2.Distance(closest.transform.position, transform.position))
+            {
+                closest = th;
+            }
+        }
+        return closest;
+    }
+
     public void OnMouseRelease()
     {
         // If it's overlapping over its home, then snap
         bool willMoveFlag = true;
-        if (isDragging && isOverlapping && textboxHome != null)
+        if (isDragging && textboxHomes.Count >=1)
         {
+            connected = true;
+            textboxHome = GetClosest();
             textboxHome.SetTextbox(this);
             willMoveFlag = false;
             transform.position = textboxHome.transform.position;
         }
         isDragging = false;
-        if (moveBehaviour != null && willMoveFlag) moveBehaviour.enabled = true;
+        if (moveBehaviour != null && willMoveFlag) 
+        {
+            moveBehaviour.enabled = true;
+        }
         
     }
 }

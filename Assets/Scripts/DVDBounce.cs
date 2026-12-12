@@ -19,7 +19,7 @@ public class DVDBounce : MonoBehaviour
     // float left = -1920/2;
     // float right = 1920/2;
 
-        float top = 1080;
+    float top = 1080;
     float bottom = 0;
     float left = 0;
     float right = 1920;
@@ -32,7 +32,7 @@ public class DVDBounce : MonoBehaviour
         float angle = UnityEngine.Random.Range((float)-Math.PI, (float) Math.PI);
         Vector2 dir = (float) Math.Sin(angle) * Vector2.up + (float) Math.Cos(angle) * Vector2.left;
         velocity = dir * UnityEngine.Random.Range(minSpeed, maxSpeed);
-        print("vel: " + velocity);
+        // print("vel: " + velocity);
 
         rb = GetComponent<Rigidbody2D>();
         rb.bodyType = RigidbodyType2D.Kinematic;
