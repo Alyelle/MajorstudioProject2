@@ -3164,6 +3164,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1545993278395626952, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_FillAmount
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1723440040139369185, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: nextLevel
       value: 12

@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -9136834448258697486, guid: e82e6d7f4001d14469cc17c2354c01fd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -399,8 +399,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 509a68956aff5dd4287378af0f52af0d, type: 2}
-  m_sharedMaterial: {fileID: -389246937638398511, guid: 509a68956aff5dd4287378af0f52af0d, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 62766fb4522f2ac41b364833707817c8, type: 2}
+  m_sharedMaterial: {fileID: -389246937638398511, guid: 62766fb4522f2ac41b364833707817c8, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -424,8 +424,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 48
-  m_fontSizeBase: 48
+  m_fontSize: 56
+  m_fontSizeBase: 56
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
