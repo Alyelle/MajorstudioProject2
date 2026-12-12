@@ -1911,11 +1911,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2004150748909891716, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 762
+      value: 1630
       objectReference: {fileID: 0}
     - target: {fileID: 2004150748909891716, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 390
+      value: 670
       objectReference: {fileID: 0}
     - target: {fileID: 2113085243153126643, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_LocalPosition.x

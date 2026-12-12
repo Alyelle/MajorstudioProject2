@@ -1935,6 +1935,18 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5084939492792827076, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.31842127
+      objectReference: {fileID: 0}
+    - target: {fileID: 5084939492792827076, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.31842127
+      objectReference: {fileID: 0}
+    - target: {fileID: 5084939492792827076, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8491234
+      objectReference: {fileID: 0}
     - target: {fileID: 5161603506974995374, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_text
       value: Cheaters deserve to die.
