@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -8,7 +9,8 @@ public class AwayFromCursor : MonoBehaviour
     [SerializeField] private float minRange = 0.1f;
     [SerializeField] private float range = 5000f;
     [SerializeField] private float forceStrength = 100000f;
-
+    // public delegate Vector2 Vector2Getter();
+    [SerializeField] public Camera trueCamera;
     private MovementManager movement;
     private Canvas canvas;
     private RectTransform canvasRectTransform;
@@ -42,19 +44,21 @@ public class AwayFromCursor : MonoBehaviour
             return;
         }
 
-        Camera eventCamera = null;
-        if (canvas.renderMode != RenderMode.ScreenSpaceOverlay)
-        {
-            eventCamera = canvas.worldCamera;
-            if (eventCamera == null)
-            {
-                eventCamera = Camera.main;
-            }
-            if (eventCamera == null)
-            {
-                return;
-            }
-        }
+        Camera eventCamera = trueCamera;
+        if (eventCamera == null) eventCamera = Camera.main;
+
+        // if (canvas.renderMode != RenderMode.ScreenSpaceOverlay)
+        // {
+        //     eventCamera = canvas.worldCamera;
+        //     if (eventCamera == null)
+        //     {
+        //         eventCamera = Camera.main;
+        //     }
+        //     if (eventCamera == null)
+        //     {
+        //         return;
+        //     }
+        // }
         
         // Script uses its own reference to the device's mouse
         if (!RectTransformUtility.ScreenPointToWorldPointInRectangle(
@@ -66,6 +70,8 @@ public class AwayFromCursor : MonoBehaviour
             return;
         }
 
+        // mouseWorldPosition = GetCursorPos==null? mouseWorldPosition : GetCursorPos();
+        
         Vector2 away = (Vector2)transform.position - (Vector2)mouseWorldPosition;
         float distance = away.magnitude;
 
