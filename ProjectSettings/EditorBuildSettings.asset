@@ -8,9 +8,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Title.unity
     guid: a3e011c6407ee14429013173631adfe1
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/END_DEFEAT.unity
     guid: de94e4f1596349b40978a38d9d3d5283
+  - enabled: 1
+    path: Assets/Scenes/levels/JUMPSCARE.unity
+    guid: d6629f43ba961dc40801b4e0c2c3b20e
   - enabled: 1
     path: Assets/Scenes/levels/0_intro_cutscene.unity
     guid: 94d50da7f857663409453ce693294d74
@@ -66,6 +69,9 @@ EditorBuildSettings:
     path: Assets/Scenes/levels/17_impossible.unity
     guid: 12e41b8001f5c1f4192621438df04057
   - enabled: 1
+    path: Assets/Scenes/levels/18_win_cutscene.unity
+    guid: 01a923461eac76442981fc73ad6e820d
+  - enabled: 0
     path: Assets/Scenes/END_VICTORY.unity
     guid: 2e69f9d7ad620d643ab4cee740f98ff6
   m_configObjects:

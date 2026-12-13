@@ -3001,6 +3001,10 @@ PrefabInstance:
       propertyPath: realCamera
       value: 
       objectReference: {fileID: 1963717454}
+    - target: {fileID: 1723440040139369185, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: losingAction
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1935849560447288339, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_Resource
       value: 

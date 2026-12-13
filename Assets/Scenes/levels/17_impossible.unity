@@ -3287,6 +3287,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4917278249544071270, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: restartToBeginning
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5161603506974995374, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_text
       value: 2+2?
