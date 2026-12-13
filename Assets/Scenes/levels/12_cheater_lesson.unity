@@ -734,6 +734,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
+--- !u!224 &952899917 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1960387268383450601, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+  m_PrefabInstance: {fileID: 6959061661406769147}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &1096995146 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 5853571818195911256, guid: 1f02558945723284bba28f6528e3d602, type: 3}
@@ -935,11 +940,11 @@ Transform:
   m_GameObject: {fileID: 1427138006}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.5, y: 1.21, z: 0}
-  m_LocalScale: {x: 0.375, y: 0.375, z: 1}
+  m_LocalPosition: {x: -0.07, y: 0.5, z: 0}
+  m_LocalScale: {x: 0.28168455, y: 0.28168455, z: 0.7511588}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6959061661406769150}
+  m_Father: {fileID: 952899917}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1427138008
 SpriteRenderer:
@@ -990,12 +995,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 905cb0443191f974bbd3f4d008a8185f, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5a02c3d4e10f70e488fccbb22e982164, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 14.71, y: 8.87}
+  m_Size: {x: 57.011433, y: 33.6}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1699,6 +1704,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3171995764709585052, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 8907327695749451003, guid: 0fe45348b36c9bf41b906895e5ad3581, type: 3}
     - target: {fileID: 4429828203529653461, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -1765,7 +1774,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: startDiag.text
-      value: ...
+      value: Can you solve this one????????????
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: correctDiag.text
@@ -1836,8 +1845,8 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8942571760350372251, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1096995146}
-    - targetCorrespondingSourceObject: {fileID: 6076700774769588432, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-      insertIndex: 2
+    - targetCorrespondingSourceObject: {fileID: 1960387268383450601, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      insertIndex: 0
       addedObject: {fileID: 1427138007}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
@@ -1849,11 +1858,6 @@ RectTransform:
 --- !u!224 &6959061661406769149 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8942571760350372251, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
-  m_PrefabInstance: {fileID: 6959061661406769147}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &6959061661406769150 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6076700774769588432, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
   m_PrefabInstance: {fileID: 6959061661406769147}
   m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
