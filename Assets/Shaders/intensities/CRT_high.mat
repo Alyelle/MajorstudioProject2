@@ -39,9 +39,9 @@ Material:
     m_Floats:
     - _blur_offset: 0.002
     - _number_of_scanlines: 50.4
-    - _scan_lines_speed: 0.083
+    - _scan_lines_speed: 0.018
     m_Colors:
     - _color: {r: 1, g: 1, b: 1, a: 1}
-    - _scanline_color: {r: 0.7735849, g: 0.7735849, b: 0.7735849, a: 1}
+    - _scanline_color: {r: 0.754717, g: 0.754717, b: 0.754717, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

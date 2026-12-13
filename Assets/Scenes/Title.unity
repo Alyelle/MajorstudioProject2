@@ -624,7 +624,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8439420794788796501, guid: 74e2917858fe7dc498ae901f02737697, type: 3}
       propertyPath: speed
-      value: 88
+      value: 81
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -704,9 +704,37 @@ PrefabInstance:
       propertyPath: m_Name
       value: TitleUI
       objectReference: {fileID: 0}
+    - target: {fileID: 934828972466835778, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_text
+      value: MS. BEHAVIOR'S MATH LESSON
+      objectReference: {fileID: 0}
+    - target: {fileID: 934828972466835778, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_fontSize
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 934828972466835778, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 2294635351234969583, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3110555448150426646, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -1133.13
+      objectReference: {fileID: 0}
+    - target: {fileID: 3110555448150426646, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: -885.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3110555448150426646, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 290
+      objectReference: {fileID: 0}
+    - target: {fileID: 3110555448150426646, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 238
       objectReference: {fileID: 0}
     - target: {fileID: 3333536303703011075, guid: 5d8ce76bff1c34740b5328e130b33ee2, type: 3}
       propertyPath: m_IsActive

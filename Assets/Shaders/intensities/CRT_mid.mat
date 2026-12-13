@@ -42,6 +42,6 @@ Material:
     - _scan_lines_speed: 0.15
     m_Colors:
     - _color: {r: 1, g: 1, b: 1, a: 1}
-    - _scanline_color: {r: 0.8930817, g: 0.8930817, b: 0.8930817, a: 1}
+    - _scanline_color: {r: 0.8207547, g: 0.8207547, b: 0.8207547, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
