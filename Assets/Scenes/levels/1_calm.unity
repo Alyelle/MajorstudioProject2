@@ -726,6 +726,10 @@ PrefabInstance:
       propertyPath: startDiag.text
       value: Let's start simple.
       objectReference: {fileID: 0}
+    - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: startDiag.voice
+      value: 
+      objectReference: {fileID: 8300000, guid: 7e47373c50c6fee4b9d7e80a1c44e9a4, type: 3}
     - target: {fileID: 9047381661890971539, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_Camera
       value: 

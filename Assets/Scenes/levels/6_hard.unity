@@ -1941,6 +1941,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 189206626317738054, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7f68bc6bae4614c49b36ac549c889119, type: 3}
     - target: {fileID: 368243182272692476, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -2003,11 +2007,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2899200101663461155, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 427.7
+      value: -279
       objectReference: {fileID: 0}
     - target: {fileID: 2899200101663461155, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 291.9
+      value: 192
       objectReference: {fileID: 0}
     - target: {fileID: 4133791126659299412, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_Resource
