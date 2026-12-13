@@ -1036,7 +1036,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[0].text
-      value: 'You didn''t calculate yourself, did you? '
+      value: 'You didn''t calculate that yourself, did you? '
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[1].text
