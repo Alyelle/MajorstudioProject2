@@ -3164,6 +3164,22 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1666812496501699477, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 280.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1666812496501699477, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 118.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1666812496501699477, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 1417
+      objectReference: {fileID: 0}
+    - target: {fileID: 1666812496501699477, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -578
+      objectReference: {fileID: 0}
     - target: {fileID: 1723440040139369185, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: nextLevel
       value: 17
@@ -3224,6 +3240,40 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4003441642585208259, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_text
+      value: 'Wipe Tears
+
+'
+      objectReference: {fileID: 0}
+    - target: {fileID: 4003441642585208259, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_fontSize
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4003441642585208259, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+    - target: {fileID: 4003441642585208259, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4003441642585208259, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 2e498d1c8094910479dc3e1b768306a4, type: 2}
+    - target: {fileID: 4003441642585208259, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4003441642585208259, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4429828203529653461, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_Name
+      value: Wipe Tears
+      objectReference: {fileID: 0}
     - target: {fileID: 4429828203529653461, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -3262,13 +3312,19 @@ PrefabInstance:
       propertyPath: distance.y
       value: 0.1
       objectReference: {fileID: 0}
+    - target: {fileID: 7798214028218476232, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -2
+      objectReference: {fileID: 0}
     - target: {fileID: 7814740184070533490, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: totalTime
       value: 65
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: startDiag.text
-      value: DO NOT FORGET.
+      value: 'Why are you crying?
+
+'
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: correctDiag.text
