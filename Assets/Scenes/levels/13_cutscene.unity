@@ -1018,6 +1018,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 332215300554040734, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.6436534
+      objectReference: {fileID: 0}
+    - target: {fileID: 332215300554040734, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3.6436534
+      objectReference: {fileID: 0}
+    - target: {fileID: 332215300554040734, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3.6436534
+      objectReference: {fileID: 0}
+    - target: {fileID: 332215300554040734, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.31
+      objectReference: {fileID: 0}
+    - target: {fileID: 332215300554040734, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 356976414843133174, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -9058538073125142049, guid: 97b68471b2842194ca5c821ae218420d, type: 3}
     - target: {fileID: 4163296180680428402, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: m_Name
       value: Cutscene
@@ -1061,15 +1085,15 @@ PrefabInstance:
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[0].voice
       value: 
-      objectReference: {fileID: 8300000, guid: e109248eff6f0124aa0709978fd7ac00, type: 3}
+      objectReference: {fileID: 8300000, guid: f84c4662e5971fd44969232e9a98dd13, type: 3}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[1].voice
       value: 
-      objectReference: {fileID: 8300000, guid: d7788360743894942bf1493e9e7f2d2b, type: 3}
+      objectReference: {fileID: 8300000, guid: 82e9e2683ff38cb4c9d0c079fc700710, type: 3}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[2].voice
       value: 
-      objectReference: {fileID: 8300000, guid: 3817cce73832b4d46a1effc3cc501765, type: 3}
+      objectReference: {fileID: 8300000, guid: 93ec8b2bf88ef1041be8749509b34e07, type: 3}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[3].voice
       value: 
