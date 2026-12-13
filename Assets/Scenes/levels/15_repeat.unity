@@ -1626,11 +1626,73 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
   m_PrefabInstance: {fileID: 717594081}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1288852742 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+  m_PrefabInstance: {fileID: 1383622660}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &1298582459 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6409491868617222018, guid: d5eaa662b5823044cbcc8e93e7b992d0, type: 3}
   m_PrefabInstance: {fileID: 429635584}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1383622660
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5290295757551181399}
+    m_Modifications:
+    - target: {fileID: 3628463465128231033, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_Name
+      value: Volume
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.1842
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.15491
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7572954642916203581, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4a62e22e295240d408df0e6b51cf025b, type: 3}
 --- !u!1001 &1409642104
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2658,6 +2720,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1640785493368420442, guid: 03c1e72639696ed4587ac686be74da8f, type: 3}
+      propertyPath: m_RenderPostProcessing
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4733139854524800551, guid: 03c1e72639696ed4587ac686be74da8f, type: 3}
       propertyPath: m_Name
       value: BlurCameraSettings
@@ -2704,9 +2770,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 5438877342129265591, guid: 03c1e72639696ed4587ac686be74da8f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1288852742}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 03c1e72639696ed4587ac686be74da8f, type: 3}
+--- !u!4 &5290295757551181399 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5438877342129265591, guid: 03c1e72639696ed4587ac686be74da8f, type: 3}
+  m_PrefabInstance: {fileID: 5290295757551181398}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6959061661406769147
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2835,7 +2909,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: startDiag.text
-      value: Forgot how to blink?
+      value: Don't cry! It will be okay!
       objectReference: {fileID: 0}
     - target: {fileID: 7858521540593637322, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: correctDiag.text
