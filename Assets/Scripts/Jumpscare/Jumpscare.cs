@@ -19,7 +19,7 @@ public class Jumpscare : MonoBehaviour
         Vector3 originalPos = teacher.transform.localPosition;
         float timer = 0f;
 
-        while (timer < 0.75f)
+        while (timer < 1.3f)
         {
             float x = Random.Range(-shakeInt, shakeInt);
             float y = Random.Range(-shakeInt, shakeInt);
