@@ -21,52 +21,52 @@ EditorBuildSettings:
     path: Assets/Scenes/levels/2_calm.unity
     guid: ae15f7a1ba6ad1d43b49c30f8e53b729
   - enabled: 1
-    path: Assets/Scenes/levels/3_impossible.unity
-    guid: 49ff0343b22f6584facbc965ddd7f1de
+    path: Assets/Scenes/levels/3_calm.unity
+    guid: 4561d1e76b6ff2240bbca0bfb0af5804
   - enabled: 1
-    path: Assets/Scenes/levels/4_cutscene.unity
-    guid: 7cdbdeae5a6de4e428013b0dc31f09c5
+    path: Assets/Scenes/levels/4_calm.unity
+    guid: 2bc391d5021e3b948bd1b86fb8033e52
   - enabled: 1
-    path: Assets/Scenes/levels/5_start_over.unity
-    guid: dfcb6e94d4d6ab2449ee20f36a549a5b
+    path: Assets/Scenes/levels/5_hard.unity
+    guid: 467d3ec37439f6b4cb9ea31356a4952c
   - enabled: 1
-    path: Assets/Scenes/levels/6_cheater_lesson.unity
-    guid: fa042b39342c7c94bb3a8f4f34ae983b
+    path: Assets/Scenes/levels/6_hard.unity
+    guid: 8dd90ce58d6bc8a4fa64b10f7c45c487
   - enabled: 1
-    path: Assets/Scenes/levels/7_cheater_lesson.unity
-    guid: 2092e0396334dd04394153d9c87e2025
+    path: Assets/Scenes/levels/7_impossible.unity
+    guid: 819945d129ac1db48b3b526f198d8861
   - enabled: 1
     path: Assets/Scenes/levels/8_cutscene.unity
-    guid: 40588f3ecb11d154e9a79c5962c32954
+    guid: 034a1c3f0e3dd414789e63a6c7981b26
   - enabled: 1
-    path: Assets/Scenes/levels/9_repeat.unity
-    guid: 5f5d0f9229b50064e9c3d0656b6a50d2
+    path: Assets/Scenes/levels/9_cheater_lesson.unity
+    guid: 0319bb01b1ca2e54290aca5f8ea4b884
   - enabled: 1
-    path: Assets/Scenes/levels/10_repeat.unity
-    guid: 5713278d09e8f344a84bb7bfcac026de
+    path: Assets/Scenes/levels/10_cheater_lesson.unity
+    guid: 9686c6b6b7d47fb40ae3d217612069e7
   - enabled: 1
-    path: Assets/Scenes/levels/11_repeat.unity
-    guid: 687d434485ff2224a8fc70b636e723c2
+    path: Assets/Scenes/levels/11_cheater_lesson.unity
+    guid: 53ef029b3e2d94a45b14a6c1518f6b5c
+  - enabled: 1
+    path: Assets/Scenes/levels/12_cheater_lesson.unity
+    guid: 928c3c82903dfc94fa4b0325fbb62b11
+  - enabled: 1
+    path: Assets/Scenes/levels/13_cutscene.unity
+    guid: 5db29bc54b3e1fd4cb33b30482d2bbd3
+  - enabled: 1
+    path: Assets/Scenes/levels/14_repeat.unity
+    guid: 3c5a79f74d913304c83926487f16be90
+  - enabled: 1
+    path: Assets/Scenes/levels/15_repeat.unity
+    guid: 1beeb827d3a5df34996a39ba6be1a546
+  - enabled: 1
+    path: Assets/Scenes/levels/16_repeat.unity
+    guid: eec727ec178d13b43b08a0a8f810f768
+  - enabled: 1
+    path: Assets/Scenes/levels/17_impossible.unity
+    guid: 12e41b8001f5c1f4192621438df04057
   - enabled: 1
     path: Assets/Scenes/END_VICTORY.unity
     guid: 2e69f9d7ad620d643ab4cee740f98ff6
-  - enabled: 0
-    path: Assets/Scenes/IntroCutscene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 0
-    path: Assets/Scenes/SampleLevel.unity
-    guid: e1b11fc3fc05c8c4885bec35d4d59ec2
-  - enabled: 0
-    path: Assets/Scenes/AJTesting/LEVEL1.unity
-    guid: ea837e7e3d5a3a14cbde71865163b9bb
-  - enabled: 0
-    path: Assets/Scenes/AJTesting/LEVEL2.unity
-    guid: d397390a6d7220e419f650296273c095
-  - enabled: 0
-    path: Assets/Scenes/AJTesting/LEVEL3.unity
-    guid: 0dc05d80514dda74c81b53de2090f132
-  - enabled: 0
-    path: Assets/Scenes/AJTesting/LEVEL2.unity
-    guid: d397390a6d7220e419f650296273c095
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
