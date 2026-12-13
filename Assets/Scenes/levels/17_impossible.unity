@@ -3162,6 +3162,10 @@ PrefabInstance:
       propertyPath: losingAction
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 1935849560447288339, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 41f9ffd0dd537d54c8e444083409b399, type: 3}
     - target: {fileID: 2089038036739356554, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: screen
       value: 
@@ -3266,6 +3270,10 @@ PrefabInstance:
       propertyPath: incorrectDiag.text
       value: Lol
       objectReference: {fileID: 0}
+    - target: {fileID: 8942580516975541325, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: a1398a1c0aa7a7b498b381c0671e2396, type: 3}
     - target: {fileID: 9015199044924952394, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_SizeDelta.x
       value: 1920
