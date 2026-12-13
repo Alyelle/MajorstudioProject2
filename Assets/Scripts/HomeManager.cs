@@ -11,6 +11,11 @@ public class HomeManager : MonoBehaviour
     List<TextboxHome> textboxHomes = new();
 
     public UnityEvent onAllHomesMatching = new();
+
+    [SerializeField] private AudioSource audioSource;
+    public AudioClip correctSFX;
+    public AudioClip incorrectSFX;
+
     void Start()
     {
         textboxHomes = transform.GetComponentsInChildren<TextboxHome>().ToList();
@@ -27,7 +32,16 @@ public class HomeManager : MonoBehaviour
                 allMatching = false;
             }
         }
-        if (allMatching) onAllHomesMatching.Invoke();
+        if (!allMatching) 
+        {
+            audioSource.PlayOneShot(incorrectSFX);
+        }
+        else 
+        {
+            // Play at the start of every scene instead
+            // AudioSource.PlayClipAtPoint(correctSFX, transform.position);
+            onAllHomesMatching.Invoke();
+        }
     }
 
     // Update is called once per frame
