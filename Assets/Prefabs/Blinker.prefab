@@ -155,6 +155,7 @@ MonoBehaviour:
   maxTime: 10
   button: {fileID: 2466623439979417154}
   screen: {fileID: 0}
+  blur: {fileID: 2100000, guid: 19461223bc938e24396ef2bdb4da6d29, type: 2}
   OnEyesBurnt:
     m_PersistentCalls:
       m_Calls: []
