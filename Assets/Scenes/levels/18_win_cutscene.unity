@@ -561,89 +561,133 @@ PrefabInstance:
       value: Title
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: typingSpeed
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.size
-      value: 14
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[0].text
-      value: My wife was a nurse.
+      value: '!!!'
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[1].text
-      value: She worked long shifts to provide us income.
+      value: My wife was a nurse.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[2].text
-      value: 'I came to home one day, lying lifeless in a dining chair. '
+      value: She worked long shifts to provide us income.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[3].text
-      value: Someone broke in and brutally murdered her.
+      value: 'I came to home one day, lying lifeless in a dining chair. '
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[4].text
-      value: 'A week ago, I participated in an underground gambling tournament. '
+      value: Someone broke in and brutally murdered her.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[5].text
-      value: We needed that money by all means.
+      value: 'A week ago, I participated in an underground gambling tournament. '
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[6].text
-      value: I cheated my way to victory...
+      value: We needed that money by all means.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[7].text
-      value: ...And she had to pay the price.
+      value: I cheated my way to victory...
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[8].text
-      value: ...
+      value: ...And she had to pay the price.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[9].text
-      value: I keep getting that reoccuring dream...
+      value: ...
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[0].voice
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 8300000, guid: f06558ae95b14654c89fdd30f7035e69, type: 3}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[10].text
-      value: My first exposure to the concept of integrity.
+      value: I keep getting that reoccuring dream...
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[11].text
-      value: It should've been me.
+      value: My first exposure to the concept of integrity.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[12].text
-      value: Cheaters deserve to die.
+      value: It should've been me.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[13].text
+      value: Cheaters deserve to die.
+      objectReference: {fileID: 0}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[14].text
       value: Cheaters deserve to die a long, horrible death.
       objectReference: {fileID: 0}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[1].voice
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 8300000, guid: b079715f652cffd44bea2e005c4cbcd7, type: 3}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[2].voice
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 8300000, guid: bf795d29dbc05294abd6d82b23d17561, type: 3}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[3].voice
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 8300000, guid: 47c335696162ecd4db42c045d7c8850d, type: 3}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[4].voice
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 8300000, guid: 9da3ae71a78521e449472cbf3d357603, type: 3}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: dial.Array.data[5].voice
       value: 
+      objectReference: {fileID: 8300000, guid: 5044926049d2a9a4cb1d8e1f193cc691, type: 3}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[6].voice
+      value: 
+      objectReference: {fileID: 8300000, guid: 4d90723e34129ab41804250ff50d3cc0, type: 3}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[7].voice
+      value: 
+      objectReference: {fileID: 8300000, guid: 6f13667adcef06042bf2d326f0137fe7, type: 3}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[8].voice
+      value: 
+      objectReference: {fileID: 8300000, guid: 5ef262dc798706840bedbff3945a171c, type: 3}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[9].voice
+      value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[10].voice
+      value: 
+      objectReference: {fileID: 8300000, guid: b84ee153e59951c42a6906b7ef5cfe60, type: 3}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[11].voice
+      value: 
+      objectReference: {fileID: 8300000, guid: 5ceb059bc6045bc43b2f3204bd673070, type: 3}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[12].voice
+      value: 
+      objectReference: {fileID: 8300000, guid: 241329aec3b78c6419398b949f693dd7, type: 3}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[13].voice
+      value: 
+      objectReference: {fileID: 8300000, guid: fc9ae561068a03040beccf550ae134a1, type: 3}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: dial.Array.data[14].voice
+      value: 
+      objectReference: {fileID: 8300000, guid: 93c84df637a7aa14bb408e8cb0cc544e, type: 3}
     - target: {fileID: 5622920607647495203, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: m_SizeDelta.x
       value: 1315.54
