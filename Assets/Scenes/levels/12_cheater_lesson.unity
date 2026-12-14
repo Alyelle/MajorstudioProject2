@@ -1793,6 +1793,10 @@ PrefabInstance:
       value: Lol
       objectReference: {fileID: 0}
     - target: {fileID: 8942580516975541325, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8942580516975541325, guid: 0ba4a15e63467a2429df42b54cd10349, type: 3}
       propertyPath: m_Resource
       value: 
       objectReference: {fileID: 8300000, guid: 86540f81915dc4d41b9910fd41e46a6f, type: 3}
