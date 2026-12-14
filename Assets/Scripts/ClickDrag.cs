@@ -71,27 +71,12 @@ public class ClickDrag : MonoBehaviour
 
         // Copy_Paste code for the button. We really should find a way to reuse some code here:
         {
-            if (Mouse.current.leftButton.wasPressedThisFrame && !isMousePressed && button != null)
+            if (Mouse.current.leftButton.wasPressedThisFrame && button != null)
             {
-                isMousePressed = true;
+                // isMousePressed = true;
                 button.Press();
             }
 
-            // When the Mouse is Held Down, and There's a Textbox
-            if (isMousePressed && button != null)
-            {
-                button.Hold(transform.position);
-            }
-            
-            // Check if Mouse Clicks on this Object
-            if (Mouse.current.leftButton.wasReleasedThisFrame && isMousePressed)
-            {
-                if (button != null)
-                {
-                    button.Release();
-                }
-                isMousePressed = false;
-            }
         }
     }
 

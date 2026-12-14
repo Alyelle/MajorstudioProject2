@@ -39,6 +39,7 @@ public class GameplaySceneManager : MonoBehaviour
 
     void Start()
     {
+        Cursor.visible = false;
         Global.sceneManager = new()
         {
             nextLevel = nextLevel
@@ -58,6 +59,11 @@ public class GameplaySceneManager : MonoBehaviour
         
         if (addGameplayDelay) StartCoroutine(DelayGameplay()); // I wonder if I have to free the coroutines on destroy.
         else state = State.GAME_START;
+    }
+
+    void OnDestroy()
+    {
+        Cursor.visible = true;
     }
 
     Vector2 GetMousePos()

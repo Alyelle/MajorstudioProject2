@@ -22,6 +22,13 @@ public class TextboxHome : MonoBehaviour
 
     public void SetTextbox(Textbox textbox)
     {
+        // removing the snappedTextbox in the most hardcoded way possible cause it's almost 11PM
+        if (snappedTextbox!=null)
+        {
+            Textbox aux = snappedTextbox;
+            aux.GetOut();
+        }
+
         snappedTextbox = textbox;
     }
 

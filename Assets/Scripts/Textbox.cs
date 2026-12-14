@@ -89,6 +89,14 @@ public class Textbox : MonoBehaviour
         // }
     }
 
+    public void GetOut()
+    {
+        connected = false;
+        textboxHome.RemoveTextbox(this);
+        moveBehaviour.enabled = true;
+        
+    }
+
     public void OnMouseClick()
     {
         // clicking a connected textbox
