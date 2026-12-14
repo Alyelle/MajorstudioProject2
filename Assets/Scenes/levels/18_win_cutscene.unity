@@ -536,6 +536,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 356976414843133174, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 7165940466613131458, guid: 469954b5bfdf77c4b8adb9a2f899a6f1, type: 3}
+    - target: {fileID: 3515917185453331812, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_VerticalAlignment
+      value: 512
+      objectReference: {fileID: 0}
     - target: {fileID: 4163296180680428402, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: m_Name
       value: Cutscene
@@ -596,6 +604,22 @@ PrefabInstance:
       propertyPath: dial.Array.data[4].voice
       value: 
       objectReference: {fileID: 8300000, guid: e59bf8fad6d15924bb6a5dbfa41aa79f, type: 3}
+    - target: {fileID: 5622920607647495203, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 1404.67
+      objectReference: {fileID: 0}
+    - target: {fileID: 5622920607647495203, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 374.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 5622920607647495203, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -51.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 5622920607647495203, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -425.68
+      objectReference: {fileID: 0}
     - target: {fileID: 6916963111786388976, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: m_UiScaleMode
       value: 1
