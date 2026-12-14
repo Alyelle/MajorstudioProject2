@@ -100,8 +100,12 @@ public class GameplaySceneManager : MonoBehaviour
         switch (losingAction)
         {
             case LosingAction.DIAG_REPEAT:
-                state = State.DIAG_INCORRECT;
-                dialogueManager.IncorrectAnswer();
+                GameLostDialogueEnd();
+
+                // This would ideally display a dialogue. 
+                // However, because I'm running out of time, I'll just make it so that it repeats instantly.
+                // state = State.DIAG_INCORRECT; 
+                // dialogueManager.IncorrectAnswer();
                 break;
             case LosingAction.JUMPSCARE:
                 Global.sceneManager.ToJumpscare();
@@ -125,8 +129,11 @@ public class GameplaySceneManager : MonoBehaviour
 
     void GameWon()
     {
-        state = State.DIAG_CORRECT;
-        dialogueManager.CorrectAnswer();
+        GameWonDialogueEnd();
+        // Ideally, this would display a dialogue. 
+        // However, cause I'm running out of time, it will just go to the next level
+        // state = State.DIAG_CORRECT;
+        // dialogueManager.CorrectAnswer();
     }
 
     void GameWonDialogueEnd()

@@ -21,6 +21,7 @@ public class CutsceneTy : MonoBehaviour
 
     [SerializeField] public float typingSpeed = 0.04f;
     [SerializeField] public string nextScene;
+    [SerializeField] bool toMenu = false;
 
     private int index = 0;
     private bool isTyping;
@@ -86,7 +87,8 @@ public class CutsceneTy : MonoBehaviour
         else
         {
             // BAD BAD BAD
-            Global.sceneManager.ToNextLevel();
+            if (toMenu) Global.sceneManager.ToMenu();
+            else Global.sceneManager.ToNextLevel();
         }
     }
 }

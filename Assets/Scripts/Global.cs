@@ -41,6 +41,11 @@ public class MySceneManager
         SceneManager.LoadScene(levelOffset + nextLevel++);
     }
 
+    public void ToMenu()
+    {
+        SceneManager.LoadScene(0);
+    }
+
     public void ToJumpscare()
     {
         SceneManager.LoadScene(loseSceneID);

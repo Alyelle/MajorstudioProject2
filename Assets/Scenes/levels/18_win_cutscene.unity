@@ -553,6 +553,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1789833190}
     - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
+      propertyPath: toMenu
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5489407179687820393, guid: 04b6735b86872d74e9c740f3c6694db6, type: 3}
       propertyPath: audioSrc
       value: 
       objectReference: {fileID: 527346757}
@@ -890,6 +894,51 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1227334114
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1227334116}
+  - component: {fileID: 1227334115}
+  m_Layer: 0
+  m_Name: SceneManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1227334115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227334114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82f155329de005c488cdb45de1762325, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuManager
+  nextLevel: 0
+--- !u!4 &1227334116
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1227334114}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3.08471, y: -0.73566, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1770852782
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1212,3 +1261,4 @@ SceneRoots:
   - {fileID: 496921}
   - {fileID: 527346758}
   - {fileID: 224274369}
+  - {fileID: 1227334116}
